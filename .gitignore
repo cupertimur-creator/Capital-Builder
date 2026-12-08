@@ -1,0 +1,20 @@
+# Unity recreates these directories when the project opens.
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Bb]uild/
+/[Bb]uilds/
+/MemoryCaptures/
+/Recordings/
+/.vs/
+/.idea/
+*.csproj
+*.sln
+*.user
+*.suo
+*.pdb
+*.unitypackage
+/Capital Builder v0.1 Demo/
+/Capital-Builder-v0.1-Windows-x64.zip

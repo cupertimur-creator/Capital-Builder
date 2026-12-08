@@ -1,0 +1,13 @@
+Шрифты интерфейса Capital Builder
+
+Cormorant Garamond — https://github.com/google/fonts/tree/main/ofl/cormorantgaramond
+Manrope — https://github.com/google/fonts/tree/main/ofl/manrope
+
+Оба семейства распространяются по SIL Open Font License 1.1.
+Оригинальные тексты лицензий и сведения об авторах находятся рядом:
+CormorantGaramond-OFL.txt и Manrope-OFL.txt.
+
+Для совместимости с Unity 2022.3 из прямых вариативных шрифтов получены
+статические начертания: Cormorant Garamond 600 (внутреннее имя CB Editorial)
+и Manrope 500 (CB Interface). В интерфейсе используются их запечённые
+SDF-атласы TextMeshPro из Resources/CapitalFonts.
